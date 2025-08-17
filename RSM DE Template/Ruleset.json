@@ -1,0 +1,91 @@
+{
+    "name": "Ruleset",
+    "description": "Description",
+    "rules": [
+        {
+            "id": "AA0175",
+            "action": "Hidden",
+            "justification": "Sometimes it makes sense"
+        },
+        {
+            "id": "AA0214",
+            "action": "Hidden",
+            "justification": "Not possible to solve"
+        },
+        {
+            "id": "AA0215",
+            "action": "Hidden",
+            "justification": "Objectname is valid."
+        },        
+        {
+            "id": "AA0218",
+            "action": "Hidden",
+            "justification": "Disabled till 31.12.2020"
+        },
+		{
+            "id": "AA0072",
+            "action": "Hidden",
+            "justification": "Disabled till 31.12.2020"
+        },
+		{
+			"id": "AA0008",
+            "action": "Error",
+            "justification": "Use parenthesis in a function call even if the function does not have any parameters."
+        },
+        {
+			"id": "AA0136",
+            "action": "Error",
+            "justification": "Do not write code that will never be hit."
+        },
+        {
+			"id": "AA0021",
+            "action": "Error",
+            "justification": "Variable declarations should be ordered by type."
+        },
+        {
+			"id": "AA0207",
+            "action": "Error",
+            "justification": "The EventSubscriber method must be local."
+        },
+        {
+			"id": "AL0479",
+            "action": "Error",
+            "justification": "There must be only one translation item for each ID."
+        },
+        {
+            "id": "AL1026",
+            "action": "Error",
+            "justification": "There must be only one translation item for each ID."
+        },
+        {
+            "id": "PTE0001",
+            "action": "Hidden",
+            "justification": "No range check."
+        },
+        {
+            "id": "PTE0002",
+            "action": "Hidden",
+            "justification": "No range check."
+        },
+        {
+            "id": "PTE0004",
+            "action": "Hidden",
+            "justification": "No Permissionsets yet."
+        },
+        {
+            "id": "PTE0005",
+            "action": "Hidden",
+            "justification": "Allow OnPrem."
+        },
+        {
+            "id": "AW0006",
+            "action": "Error",
+            "justification": "UsageCategory and ApplicationArea must be set."
+        },
+        {
+            "id": "AW0011",
+            "action":"Hidden",
+            "justification": "Add PromotedOnly=true to some or all promoted actions to avoid identical actions from appearing in both the promoted and default sections of the command bar."
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "al.enableCodeAnalysis": true,
+    "al.backgroundCodeAnalysis": true,
+    "al.codeAnalyzers": ["${CodeCop}", "${PerTenantExtensionCop}", "${UICop}"],
+    "al.ruleSetPath": ".\\Ruleset.json",
+    "CRS.ObjectNamePrefix": "RSM ",
+    "CRS.RemovePrefixFromFilename": true,
+    "CRS.FileNamePattern": "<Prefix>-<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.FileNamePatternExtensions": "<Prefix>-<ObjectNameShort>.<ObjectTypeShortPascalCase>.al",
+    "CRS.OnSaveAlFileAction": "Reorganize",
+    "CRS.ReorganizeByNamespace": true,
+}

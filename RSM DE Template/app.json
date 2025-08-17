@@ -1,0 +1,31 @@
+{
+  "id": "e7881200-08b5-4df0-a7c4-94cd4de064a5",
+  "name": "RSM DE Template",
+  "publisher": "RSM Ebner Stolz",
+  "version": "0.0.0.001",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "features": ["TranslationFile"],
+  "dependencies": [
+  ],
+  "screenshots": [],
+  "platform": "25.0.0.0",
+  "application": "25.0.0.0",
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 60000
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false
+  },
+  "runtime": "14.0"
+}

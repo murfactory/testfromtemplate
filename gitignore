@@ -1,0 +1,5 @@
+/.vscode/*
+/.alpackages/*
+/*.app
+/.adc/setup_*.json
+/.vs
